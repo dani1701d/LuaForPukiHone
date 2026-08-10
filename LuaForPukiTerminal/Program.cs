@@ -1,7 +1,7 @@
 ﻿using NLua;
 
 string command;
-string filePath = "";
+string filePath = null;
 
 for (int i = 0; i < args.Length; i++)
 {
