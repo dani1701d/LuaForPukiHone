@@ -3,14 +3,10 @@
 string command;
 string filePath = null;
 
-for (int i = 0; i < args.Length; i++)
+int fileIndex = Array.IndexOf(args, "--file");
+if (fileIndex != -1 && fileIndex + 1 < args.Length)
 {
-    // Проверяем, равен ли текущий элемент --file и есть ли следующий элемент
-    if (args[i] == "--file" && i + 1 < args.Length)
-    {
-        filePath = args[i + 1];
-        break;
-    }
+    filePath = args[fileIndex + 1];
 }
 
 if (filePath != null)
